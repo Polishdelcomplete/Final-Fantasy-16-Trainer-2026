@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Final Fantasy XVI Trainer** for Windows.
 
 <p align="center">
-  <a href="https://finalfantasy16trainer.wonderchain.fun/">
+  <a href="https://finalfantasy16trainer.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Final%20Fantasy%20XVI%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Final Fantasy XVI Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[finalfantasy16trainer.wonderchain.fun](https://finalfantasy16trainer.wonderchain.fun/)** |
-| **Full URL** | `https://finalfantasy16trainer.wonderchain.fun/` |
+| **Direct link** | **[finalfantasy16trainer.kolmods.com](https://finalfantasy16trainer.kolmods.com/)** |
+| **Full URL** | `https://finalfantasy16trainer.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — finalfantasy16trainer.wonderchain.fun](https://finalfantasy16trainer.wonderchain.fun/)** (link above)
+1. Click **[Download — finalfantasy16trainer.kolmods.com](https://finalfantasy16trainer.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://finalfantasy16trainer.wonderchain.fun/"><strong>⬇ Download Final Fantasy XVI Trainer now</strong></a></p>
+<p align="center"><a href="https://finalfantasy16trainer.kolmods.com/"><strong>⬇ Download Final Fantasy XVI Trainer now</strong></a></p>
 
 ---
 
